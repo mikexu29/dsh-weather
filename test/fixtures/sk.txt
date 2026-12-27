@@ -1,0 +1,1 @@
+var dataSK={"nameen":"beijing","cityname":"北京","city":"101010100","temp":"-2.7","tempf":"27.1","WD":"西风","wde":"W","WS":"1级","wse":"5km\/h","SD":"43%","sd":"43%","qy":"1016","njd":"21km","time":"18:50","rain":"0","rain24h":"0","aqi":"42","aqi_pm25":"42","weather":"晴","weathere":"Sunny","weathercode":"d00","limitnumber":"不限行","date":"12月27日(星期日)"}

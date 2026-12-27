@@ -1,0 +1,10 @@
+# dsh bundle patch: insert the dsh-weather plugin into a profile's layer stack.
+- insert:
+    - id: dsh-weather
+      name: 'dsh-weather'
+      config:
+        location: auto
+        provider: china-weather
+        temperatureUnit: celsius
+        showWidget: true
+        refreshMinutes: 10

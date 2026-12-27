@@ -1,0 +1,2 @@
+<input type="hidden" id="hidden_title" value="12月27日20时 周日  晴  -5/3°C" />
+<input type="hidden" id="update_time" value="18:00"/>

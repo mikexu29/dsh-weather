@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Weather",
+    "description": "A weather plugin for teaching and research. Choose China Weather Network or Open-Meteo in Settings → 天气 for today and the next 15 days. Use /weather [city] for a complete widget-style code block, ask the model for a weather card, or view the persistent bottom-left sidebar widget with location, today and the next three days (interface text is Chinese). The host shares a cache, coalesces concurrent requests and paces/circuit-breaks upstream calls. Not an official forecast or warning; data and trademark rights belong to their respective owners."
+  }
+}
